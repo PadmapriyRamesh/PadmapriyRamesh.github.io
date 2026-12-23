@@ -1,145 +1,295 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Padmapriya Ramesh | JustThoughtsView</title>
-
+<title>Padmapriya Ramesh | Creative Digital Marketing</title>
+<meta name="description" content="Padmapriya Ramesh – Content Writer, Social Media Marketer and Founder of JustThoughtsView.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-* {
-    box-sizing: border-box;
+:root {
+  --cream: #fffaf5;
+  --lavender: #e9ddf5;
+  --purple: #79538d;
+  --dark: #292331;
+  --peach: #f8dfd2;
+  --muted: #716a76;
+  --white: #ffffff;
 }
-
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #fff8f5;
-    color: #333;
-    line-height: 1.7;
+  margin: 0;
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
 }
-
-header {
-    background: #633b58;
-    color: white;
-    text-align: center;
-    padding: 80px 20px;
+a { color: inherit; text-decoration: none; }
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: rgba(255,250,245,.95);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #eee5ed;
 }
-
-header h1 {
-    font-size: 38px;
+.logo { font-weight: 800; font-size: 19px; color: var(--purple); }
+.nav-links { display: flex; gap: 25px; font-size: 13px; font-weight: 600; }
+.nav-links a:hover { color: var(--purple); }
+.hero {
+  min-height: 580px;
+  padding: 100px 9%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg,#f1e6f8,#fff4ec 75%);
 }
-
-header p {
-    font-size: 18px;
+.hero-inner { max-width: 850px; }
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--purple);
+  font-weight: 700;
+  font-size: 12px;
 }
-
-section {
-    max-width: 850px;
-    margin: auto;
-    padding: 35px 20px;
+h1,h2,h3 { line-height: 1.2; }
+h1 {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(45px,7vw,76px);
+  margin: 20px 0;
 }
-
-h2 {
-    color: #824d70;
+h1 span { color: var(--purple); font-style: italic; }
+.hero p { max-width: 600px; color: var(--muted); font-size: 17px; }
+.buttons { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+.btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 14px;
+  background: var(--purple);
+  color: white;
 }
-
-.services {
-    background: white;
-    padding: 22px;
-    margin: 15px 0;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #ddd;
+.btn.light { background: white; color: var(--purple); border: 1px solid #d9c6e5; }
+section { padding: 85px 9%; }
+.section-heading { max-width: 650px; margin-bottom: 35px; }
+.section-heading h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(32px,4vw,46px);
+  margin: 10px 0;
 }
-
-a {
-    color: #824d70;
-    font-weight: bold;
+.section-heading p { color: var(--muted); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 50px;
+  align-items: center;
 }
-
-.contact {
-    text-align: center;
+.about-note {
+  background: var(--lavender);
+  border-radius: 25px;
+  padding: 40px;
+  font-family: 'Playfair Display',serif;
+  font-size: 27px;
+  line-height: 1.5;
 }
-
+.about-copy p { color: var(--muted); }
+.services-section { background: #f6eff8; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+.service-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid #eee5ef;
+  transition: transform .2s;
+}
+.service-card:hover { transform: translateY(-5px); }
+.number { color: var(--purple); font-weight: 800; font-size: 13px; }
+.service-card h3 { font-size: 21px; margin: 15px 0 8px; }
+.service-card p { color: var(--muted); font-size: 14px; }
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+.work-card {
+  background: white;
+  border: 1px solid #eee5ed;
+  border-radius: 20px;
+  padding: 25px;
+  min-height: 190px;
+}
+.work-card .symbol { font-size: 30px; }
+.work-card h3 { margin-bottom: 8px; }
+.work-card p { color: var(--muted); font-size: 14px; }
+.brand-section { background: #f8e8df; }
+.brand-box {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+.brand-box h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(38px,5vw,58px);
+  color: var(--purple);
+}
+.brand-box p { color: #665c65; }
+.contact-section { text-align: center; }
+.contact-section h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: 45px;
+}
+.contact-section p { color: var(--muted); }
 footer {
-    background: #633b58;
-    color: white;
-    text-align: center;
-    padding: 25px;
+  text-align: center;
+  background: var(--dark);
+  color: white;
+  padding: 28px 15px;
+  font-size: 13px;
+}
+footer p { margin: 5px; color: #ddd1e2; }
+@media(max-width:700px) {
+  nav { padding: 16px 5%; }
+  .nav-links { gap: 12px; font-size: 11px; }
+  .hero { padding: 75px 7%; min-height: 500px; }
+  section { padding: 65px 7%; }
+  .about-grid,.grid,.portfolio-grid { grid-template-columns: 1fr; }
+  .about-note { font-size: 23px; padding: 28px; }
+}
+@media(max-width:420px) {
+  .nav-links { gap: 8px; font-size: 10px; }
+  .logo { font-size: 15px; }
 }
 </style>
 </head>
-
 <body>
 
-<header>
-    <h1>Hi, I'm Padmapriya Ramesh</h1>
-    <p>Founder of JustThoughtsView</p>
-    <p>Turning Ideas into Digital Impact</p>
+<nav>
+  <a class="logo" href="#home">JustThoughtsView.</a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#work">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">Creative mind · Digital storyteller</div>
+    <h1>Hi, I'm <span>Padmapriya.</span><br>Ideas deserve impact.</h1>
+    <p>I'm a self-taught digital marketing enthusiast, content creator and founder of JustThoughtsView. I turn ideas into meaningful content and help brands build their digital presence.</p>
+    <div class="buttons">
+      <a class="btn" href="#work">Explore My Work ↗</a>
+      <a class="btn light" href="#contact">Let's Connect</a>
+    </div>
+  </div>
 </header>
 
-<section>
-    <h2>About Me</h2>
-    <p>
-    I'm Padmapriya Ramesh, a self-taught digital marketing
-    enthusiast and content creator.
-
-    I believe every idea has a story.
-    My passion is transforming ideas into meaningful
-    digital content and helping brands grow online.
-    </p>
+<section id="about">
+  <div class="about-grid">
+    <div class="about-copy">
+      <div class="eyebrow">A little about me</div>
+      <h2 class="section-heading" style="font-family:'Playfair Display',serif;font-size:42px">Creativity with a purpose.</h2>
+      <p>I'm Padmapriya Ramesh, based in Chennai. My journey into digital marketing grew from a love for writing, creativity and expressing ideas.</p>
+      <p>Through learning and hands-on practice, I've been exploring content strategy, social media and personal branding. I believe good content is not just about being seen. It's about creating a connection.</p>
+      <p>I'm continuously learning, experimenting and building my skills to create meaningful digital experiences.</p>
+    </div>
+    <div class="about-note">
+      "Every idea has a story. Every story deserves to be heard."
+    </div>
+  </div>
 </section>
 
-<section>
+<section class="services-section" id="services">
+  <div class="section-heading">
+    <div class="eyebrow">What I can help with</div>
     <h2>My Services</h2>
-
-    <div class="services">
-        <h3>Social Media Marketing</h3>
-        <p>Content planning, social media management
-        and audience engagement.</p>
+    <p>Creative solutions to help your brand communicate, connect and grow.</p>
+  </div>
+  <div class="grid">
+    <div class="service-card">
+      <div class="number">01 / STRATEGY</div>
+      <h3>Social Media Marketing</h3>
+      <p>Content planning, social media post ideas, audience engagement and consistent brand communication.</p>
     </div>
-
-    <div class="services">
-        <h3>Content Writing</h3>
-        <p>Creative captions, social media posts
-        and engaging brand content.</p>
+    <div class="service-card">
+      <div class="number">02 / WORDS</div>
+      <h3>Content Writing</h3>
+      <p>Creative captions, carousel copy, social media content and relatable brand storytelling.</p>
     </div>
-
-    <div class="services">
-        <h3>Personal Branding</h3>
-        <p>Building meaningful digital identities
-        and consistent online presence.</p>
+    <div class="service-card">
+      <div class="number">03 / IDENTITY</div>
+      <h3>Personal Branding</h3>
+      <p>Helping individuals communicate their identity, strengths and ideas through meaningful content.</p>
     </div>
+    <div class="service-card">
+      <div class="number">04 / IDEAS</div>
+      <h3>Content Strategy</h3>
+      <p>Developing content themes, creative directions and practical content calendars for social platforms.</p>
+    </div>
+  </div>
 </section>
 
-<section>
-    <h2>My Brand – JustThoughtsView</h2>
-    <p>
-    A creative space that started with thoughts
-    and grew into a personal branding journey.
-    </p>
-
-    <p>
-    Real thoughts. Meaningful stories. Digital impact.
-    </p>
-
-    <a href="https://www.instagram.com/justthoughtsview/">
-    Visit My Instagram
-    </a>
+<section id="work">
+  <div class="section-heading">
+    <div class="eyebrow">A glimpse of my creativity</div>
+    <h2>My Creative Portfolio</h2>
+    <p>A collection of content concepts, writing and personal brand experiments.</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="work-card">
+      <div class="symbol">✦</div>
+      <h3>Carousel Content</h3>
+      <p>Creative Instagram carousel concepts and educational storytelling.</p>
+    </div>
+    <div class="work-card">
+      <div class="symbol">✍</div>
+      <h3>Content Writing</h3>
+      <p>Captions, quotes and relatable content created with a human touch.</p>
+    </div>
+    <div class="work-card">
+      <div class="symbol">◈</div>
+      <h3>Social Media Ideas</h3>
+      <p>Content themes, post ideas and strategies for building online presence.</p>
+    </div>
+  </div>
 </section>
 
-<section class="contact">
-    <h2>Let's Connect</h2>
-    <p>Have a project or collaboration in mind?</p>
+<section class="brand-section">
+  <div class="brand-box">
+    <div class="eyebrow">My personal brand</div>
+    <h2>JustThoughtsView</h2>
+    <p>What started as a space to express thoughts became a journey of creativity, consistency and personal branding.</p>
+    <p>Real thoughts. Meaningful stories. A growing digital journey.</p>
+    <a class="btn" href="https://www.instagram.com/justthoughtsview/" target="_blank" rel="noopener noreferrer">Explore My Instagram ↗</a>
+  </div>
+</section>
 
-    <a href="https://www.instagram.com/justthoughtsview/">
-    Connect With Me
-    </a>
+<section class="contact-section" id="contact">
+  <div class="eyebrow">Have an idea?</div>
+  <h2>Let's create something meaningful.</h2>
+  <p>Looking for creative content or social media support? I'd love to connect.</p>
+  <div class="buttons" style="justify-content:center">
+    <a class="btn" href="https://www.instagram.com/justthoughtsview/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    <a class="btn light" href="mailto:">Email Me</a>
+  </div>
 </section>
 
 <footer>
-    <p>© 2026 Padmapriya Ramesh | JustThoughtsView</p>
+  <strong>Padmapriya Ramesh | JustThoughtsView</strong>
+  <p>Turning Ideas into Digital Impact.</p>
+  <p>© 2026 All rights reserved.</p>
 </footer>
 
 </body>
